@@ -14,11 +14,11 @@ UX:
   * experimental tag cloud
   * cli utility to `tag` evidence
 
-downstream integration:
+Downstream integration:
   * change default kafka topic
   * elastic: 
     * prevent field explosion, store source json as string
     * elastic utils
 
-project misc:
+Project misc:
   * remove unnecessary files
