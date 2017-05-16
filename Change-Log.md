@@ -1,4 +1,3 @@
-# Welcome to the g2p-aggregator wiki!
 
 ## Release 0.2
 
